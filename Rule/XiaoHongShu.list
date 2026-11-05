@@ -4,9 +4,18 @@
 # UPDATED: 2025-06-06 09:18:50
 # HOST-SUFFIX: 4
 # TOTAL: 4
-HOST-SUFFIX,fengkongcloud.com,XiaoHongShu
+# HOST-SUFFIX,fengkongcloud.com,XiaoHongShu
+# HOST-SUFFIX,xhscdn.com,XiaoHongShu
+# HOST-SUFFIX,xhscdn.net,XiaoHongShu
+# HOST-SUFFIX,xiaohongshu.com,XiaoHongShu
+# HOST-SUFFIX,rnote.con,XiaoHongShu
+
+HOST-SUFFIX,xiaohongshu.com,XiaoHongShu
 HOST-SUFFIX,xhscdn.com,XiaoHongShu
 HOST-SUFFIX,xhscdn.net,XiaoHongShu
-HOST-SUFFIX,xiaohongshu.com,XiaoHongShu
-
-HOST-SUFFIX,rnote.con,XiaoHongShu
+HOST-SUFFIX,xhslink.com,XiaoHongShu
+HOST-SUFFIX,xhslink.cn,XiaoHongShu
+HOST-SUFFIX,xhsurl.com,XiaoHongShu
+HOST-SUFFIX,xhs.cn,XiaoHongShu
+HOST-SUFFIX,rednote.com,XiaoHongShu
+HOST-SUFFIX,fengkongcloud.com,XiaoHongShu
